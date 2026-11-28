@@ -20,6 +20,7 @@ Here you will find libraries used in private projects and softwares for general 
 
 #### Web Games / Mods
 
+- [neobrasfoot](https://github.com/Novout/neobrasfoot): A Brasfoot-style game in Web Browser.
 - [konstanta](https://github.com/Novout/konstanta): 🕹️ A 2D RPG Procedural-Map in Web Browser.
 - [history](https://github.com/Novout/history): 🎯 A 4X Strategy Game in Web Browser.
 - [batalo](https://github.com/Novout/batalo): A Frost Remnants Web Card Game.
